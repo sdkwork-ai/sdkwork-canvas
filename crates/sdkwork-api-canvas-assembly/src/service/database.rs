@@ -1,28 +1,46 @@
-use sdkwork_database_config::DatabaseConfig;
-use sqlx::any::AnyPoolOptions;
+use sqlx::postgres::PgPoolOptions;
 
 use sdkwork_canvas_pages_repository_sqlx::canvas_store::SqlCanvasStore;
-use sdkwork_canvas_pages_repository_sqlx::install_sqlite_schema;
+use sdkwork_canvas_pages_repository_sqlx::install_postgres_schema;
 use sdkwork_canvas_pages_service::service::CanvasPagesService;
 
 use super::drive_port::CanvasApiDrivePort;
 
+/// Assemble the Canvas service on the authoritative PostgreSQL database.
+///
+/// Canvas is a server module and this assembly is its server entrypoint, so it
+/// has exactly one database profile: the workspace PostgreSQL one. It previously
+/// inspected `SDKWORK_DATABASE_SQLITE_URL` and, when present, resolved a
+/// client-local SQLite store instead — which let one process decide its own
+/// persistence engine at runtime. That branch is gone:
+///
+/// * the manifest declares `engines: ["postgres"]`, so a SQLite branch contradicted
+///   the module's own contract;
+/// * a gateway replica on a SQLite file cannot be replicated, cannot share writes
+///   with a sibling replica, and cannot be backed up on the same schedule as the
+///   rest of the tenant's data;
+/// * `DATABASE_SPEC.md` §3.1 requires a server runtime to *reject* a SQLite
+///   configuration rather than translate it.
+///
+/// A client application that wants a local canvas cache does so in its own client
+/// module; it does not steer a server boot.
 pub async fn assemble_canvas_service_from_env(
 ) -> Result<CanvasPagesService<SqlCanvasStore, CanvasApiDrivePort>, String> {
-    sqlx::any::install_default_drivers();
-    // Canvas pages persist to client-local SQLite (ENVIRONMENT_SPEC §7.2): the
-    // SqlCanvasStore and schema installer are SQLite-only. When the deployment
-    // declares SDKWORK_DATABASE_SQLITE_URL it takes precedence over the
-    // workspace PostgreSQL profile so embedded gateway deployments can run
-    // canvas against the client-local store while every other module uses
-    // PostgreSQL; the legacy workspace resolution keeps standalone behavior.
-    let config = if sdkwork_database_config::client_local_sqlite_url_configured() {
-        DatabaseConfig::load_client_local_from_env("canvas")
-    } else {
-        DatabaseConfig::from_env("canvas")
+    let config = sdkwork_database_config::DatabaseConfig::from_env("canvas")
+        .map_err(|error| format!("resolve Canvas Database config failed: {error}"))?;
+
+    // `from_env` already rejects a `sqlite:` URL and `SDKWORK_DATABASE_ENGINE=sqlite`
+    // as configuration errors, so reaching this point means a verified PostgreSQL
+    // profile. The explicit engine check below keeps that guarantee local to this
+    // assembly, so a future config change cannot silently downgrade the store.
+    if config.engine != sdkwork_database_config::DatabaseEngine::Postgres {
+        return Err(
+            "Canvas requires the PostgreSQL workspace profile; a client-local SQLite database is not a server database"
+                .to_string(),
+        );
     }
-    .map_err(|error| format!("resolve Canvas Database config failed: {error}"))?;
-    let pool = AnyPoolOptions::new()
+
+    let pool = PgPoolOptions::new()
         .max_connections(config.max_connections)
         .min_connections(config.min_connections)
         .acquire_timeout(config.acquire_timeout())
@@ -31,7 +49,7 @@ pub async fn assemble_canvas_service_from_env(
         .connect(&config.url)
         .await
         .map_err(|error| format!("connect Canvas Database failed: {error}"))?;
-    install_sqlite_schema(&pool)
+    install_postgres_schema(&pool)
         .await
         .map_err(|error| format!("install canvas schema failed: {error}"))?;
 

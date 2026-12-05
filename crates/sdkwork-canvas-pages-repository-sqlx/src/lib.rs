@@ -9,4 +9,4 @@ pub use bootstrap::{
     CanvasDatabaseHost, CanvasDatabasePool,
 };
 pub use canvas_store::SqlCanvasStore;
-pub use schema::install_sqlite_schema;
+pub use schema::{install_postgres_schema, POSTGRES_CORE_SQL};

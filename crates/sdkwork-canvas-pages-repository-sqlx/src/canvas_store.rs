@@ -6,15 +6,15 @@ use sdkwork_canvas_pages_service::domain::{
 use sdkwork_canvas_pages_service::error::{internal_sql_error, CanvasProductError};
 use sdkwork_canvas_pages_service::ports::CanvasRepository;
 use async_trait::async_trait;
-use sqlx::{AnyPool, Row};
+use sqlx::{PgPool, Postgres, Row};
 
 #[derive(Clone)]
 pub struct SqlCanvasStore {
-    pool: AnyPool,
+    pool: PgPool,
 }
 
 impl SqlCanvasStore {
-    pub fn new(pool: AnyPool) -> Self {
+    pub fn new(pool: PgPool) -> Self {
         Self { pool }
     }
 }
@@ -1472,7 +1472,7 @@ fn like_contains_pattern(query: &str) -> String {
     escaped
 }
 
-fn map_workspace(row: &sqlx::any::AnyRow) -> Workspace {
+fn map_workspace(row: &sqlx::postgres::PgRow) -> Workspace {
     Workspace {
         id: row.get("id"),
         tenant_id: row.get("tenant_id"),
@@ -1494,7 +1494,7 @@ fn map_workspace(row: &sqlx::any::AnyRow) -> Workspace {
     }
 }
 
-fn map_page(row: &sqlx::any::AnyRow) -> Result<Page, CanvasProductError> {
+fn map_page(row: &sqlx::postgres::PgRow) -> Result<Page, CanvasProductError> {
     let page_kind: String = row.get("page_kind");
     let page_kind = PageKind::try_from_str(&page_kind).ok_or_else(|| {
         CanvasProductError::Internal(format!("invalid persisted page_kind: {page_kind}"))
@@ -1537,7 +1537,7 @@ fn map_page(row: &sqlx::any::AnyRow) -> Result<Page, CanvasProductError> {
     })
 }
 
-fn map_ai_job(row: &sqlx::any::AnyRow) -> Result<AiJob, CanvasProductError> {
+fn map_ai_job(row: &sqlx::postgres::PgRow) -> Result<AiJob, CanvasProductError> {
     let result_json: Option<String> = row.get("result_json");
     let result = result_json
         .as_deref()
@@ -1564,7 +1564,7 @@ fn map_ai_job(row: &sqlx::any::AnyRow) -> Result<AiJob, CanvasProductError> {
     })
 }
 
-fn map_ai_job_source(row: &sqlx::any::AnyRow) -> AiJobSource {
+fn map_ai_job_source(row: &sqlx::postgres::PgRow) -> AiJobSource {
     AiJobSource {
         id: row.get("id"),
         tenant_id: row.get("tenant_id"),
@@ -1581,7 +1581,7 @@ fn map_ai_job_source(row: &sqlx::any::AnyRow) -> AiJobSource {
     }
 }
 
-fn map_ai_suggestion(row: &sqlx::any::AnyRow) -> Result<AiSuggestion, CanvasProductError> {
+fn map_ai_suggestion(row: &sqlx::postgres::PgRow) -> Result<AiSuggestion, CanvasProductError> {
     let payload_json: String = row.get("payload_json");
     let payload = serde_json::from_str(&payload_json).map_err(|error| {
         CanvasProductError::Internal(format!("invalid canvas_ai_suggestion payload_json: {error}"))
@@ -1649,7 +1649,7 @@ impl SqlCanvasStore {
     }
 }
 
-fn map_ai_feedback(row: &sqlx::any::AnyRow) -> AiFeedback {
+fn map_ai_feedback(row: &sqlx::postgres::PgRow) -> AiFeedback {
     AiFeedback {
         id: row.get("id"),
         tenant_id: row.get("tenant_id"),
