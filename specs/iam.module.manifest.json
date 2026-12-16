@@ -15,7 +15,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_ai_jobs"
       },
       {
         "code": "canvas.ai_suggestions.feedback.write",
@@ -24,7 +25,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_ai_suggestions_feedback"
       },
       {
         "code": "canvas.ai_suggestions.write",
@@ -33,7 +35,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_ai_suggestions"
       },
       {
         "code": "canvas.backend.ai_jobs.read",
@@ -42,7 +45,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_ai_jobs"
       },
       {
         "code": "canvas.backend.ai_jobs.write",
@@ -51,7 +55,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_ai_jobs"
       },
       {
         "code": "canvas.backend.ai_suggestions.feedback.read",
@@ -60,7 +65,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_ai_suggestions_feedback"
       },
       {
         "code": "canvas.backend.ai_suggestions.write",
@@ -69,7 +75,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_ai_suggestions"
       },
       {
         "code": "canvas.backend.diagnostics.read",
@@ -78,7 +85,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_diagnostics"
       },
       {
         "code": "canvas.backend.diagnostics.write",
@@ -87,7 +95,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_diagnostics"
       },
       {
         "code": "canvas.backend.index_jobs.read",
@@ -96,7 +105,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_index_jobs"
       },
       {
         "code": "canvas.backend.index_jobs.write",
@@ -105,7 +115,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_index_jobs"
       },
       {
         "code": "canvas.backend.projections.rebuild",
@@ -114,7 +125,8 @@
         "action": "rebuild",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_projections"
       },
       {
         "code": "canvas.backend.workspaces.read",
@@ -123,7 +135,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_workspaces"
       },
       {
         "code": "canvas.backend.workspaces.write",
@@ -132,7 +145,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_backend_workspaces"
       },
       {
         "code": "canvas.boards.ai_suggestions.read",
@@ -141,7 +155,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_boards_ai_suggestions"
       },
       {
         "code": "canvas.boards.content.read",
@@ -150,7 +165,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_boards_content"
       },
       {
         "code": "canvas.boards.content.write",
@@ -159,7 +175,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_boards_content"
       },
       {
         "code": "canvas.boards.read",
@@ -168,7 +185,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_boards"
       },
       {
         "code": "canvas.boards.versions.read",
@@ -177,7 +195,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_boards_versions"
       },
       {
         "code": "canvas.boards.versions.write",
@@ -186,7 +205,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_boards_versions"
       },
       {
         "code": "canvas.boards.write",
@@ -195,7 +215,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_boards"
       },
       {
         "code": "canvas.open.exports.read",
@@ -204,7 +225,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_exports"
       },
       {
         "code": "canvas.open.exports.write",
@@ -213,7 +235,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_exports"
       },
       {
         "code": "canvas.open.pages.content.read",
@@ -222,7 +245,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_pages_content"
       },
       {
         "code": "canvas.open.pages.content.write",
@@ -231,7 +255,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_pages_content"
       },
       {
         "code": "canvas.open.pages.read",
@@ -240,7 +265,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_pages"
       },
       {
         "code": "canvas.open.pages.versions.read",
@@ -249,7 +275,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_pages_versions"
       },
       {
         "code": "canvas.open.pages.versions.write",
@@ -258,7 +285,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_pages_versions"
       },
       {
         "code": "canvas.open.pages.write",
@@ -267,7 +295,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_pages"
       },
       {
         "code": "canvas.open.search.query",
@@ -276,7 +305,8 @@
         "action": "query",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_search"
       },
       {
         "code": "canvas.open.workspaces.read",
@@ -285,7 +315,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_open_workspaces"
       },
       {
         "code": "canvas.search.query",
@@ -294,7 +325,8 @@
         "action": "query",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_search"
       },
       {
         "code": "canvas.workspaces.read",
@@ -303,7 +335,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_workspaces"
       },
       {
         "code": "canvas.workspaces.write",
@@ -312,7 +345,8 @@
         "action": "write",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "canvas.canvas_workspaces"
       }
     ],
     "openapiAuthorities": [
@@ -330,6 +364,206 @@
         "authority": "sdkwork-canvas-open-api",
         "surface": "open-api",
         "path": "../apis/open-api/canvas/canvas-open-api.openapi.json"
+      }
+    ],
+    "groups": [
+      {
+        "code": "canvas.canvas_ai_jobs",
+        "name": "Ai Jobs",
+        "description": "Permission bundle owned by canvas for ai_jobs",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_ai_suggestions",
+        "name": "Ai Suggestions",
+        "description": "Permission bundle owned by canvas for ai_suggestions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_ai_suggestions_feedback",
+        "name": "Ai Suggestions Feedback",
+        "description": "Permission bundle owned by canvas for ai_suggestions.feedback",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_backend_ai_jobs",
+        "name": "Backend Ai Jobs",
+        "description": "Permission bundle owned by canvas for backend.ai_jobs",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_backend_ai_suggestions",
+        "name": "Backend Ai Suggestions",
+        "description": "Permission bundle owned by canvas for backend.ai_suggestions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_backend_ai_suggestions_feedback",
+        "name": "Backend Ai Suggestions Feedback",
+        "description": "Permission bundle owned by canvas for backend.ai_suggestions.feedback",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_backend_diagnostics",
+        "name": "Backend Diagnostics",
+        "description": "Permission bundle owned by canvas for backend.diagnostics",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_backend_index_jobs",
+        "name": "Backend Index Jobs",
+        "description": "Permission bundle owned by canvas for backend.index_jobs",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_backend_projections",
+        "name": "Backend Projections",
+        "description": "Permission bundle owned by canvas for backend.projections",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_backend_workspaces",
+        "name": "Backend Workspaces",
+        "description": "Permission bundle owned by canvas for backend.workspaces",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_boards",
+        "name": "Boards",
+        "description": "Permission bundle owned by canvas for boards",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_boards_ai_suggestions",
+        "name": "Boards Ai Suggestions",
+        "description": "Permission bundle owned by canvas for boards.ai_suggestions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_boards_content",
+        "name": "Boards Content",
+        "description": "Permission bundle owned by canvas for boards.content",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_boards_versions",
+        "name": "Boards Versions",
+        "description": "Permission bundle owned by canvas for boards.versions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_open_exports",
+        "name": "Open Exports",
+        "description": "Permission bundle owned by canvas for open.exports",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_open_pages",
+        "name": "Open Pages",
+        "description": "Permission bundle owned by canvas for open.pages",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_open_pages_content",
+        "name": "Open Pages Content",
+        "description": "Permission bundle owned by canvas for open.pages.content",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_open_pages_versions",
+        "name": "Open Pages Versions",
+        "description": "Permission bundle owned by canvas for open.pages.versions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_open_search",
+        "name": "Open Search",
+        "description": "Permission bundle owned by canvas for open.search",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_open_workspaces",
+        "name": "Open Workspaces",
+        "description": "Permission bundle owned by canvas for open.workspaces",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_search",
+        "name": "Search",
+        "description": "Permission bundle owned by canvas for search",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "canvas.canvas_workspaces",
+        "name": "Workspaces",
+        "description": "Permission bundle owned by canvas for workspaces",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
       }
     ]
   },
