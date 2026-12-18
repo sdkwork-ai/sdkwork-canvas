@@ -6,7 +6,7 @@
   "dependencies": {
     "@sdkwork/app-topology": "workspace:*"
   },
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "stop": "pnpm exec sdkwork-app stop",
     "dev": "pnpm dev:standalone",
@@ -117,11 +117,6 @@
       "types": "./src/index.ts",
       "import": "./src/index.ts",
       "default": "./src/index.ts"
-    }
-  },
-  "pnpm": {
-    "overrides": {
-      "@sdkwork/sdk-common": "workspace:*"
     }
   }
 }
