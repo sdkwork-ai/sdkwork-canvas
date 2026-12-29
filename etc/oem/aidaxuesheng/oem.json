@@ -75,8 +75,8 @@
   },
   "surfaces": {
     "sdkwork-canvas-pc": {
-      "deployApplicationId": "390908459572269057",
-      "deployApplicationUuid": "d0e0f615-9e0f-4816-aeef-4d8fc02f73bb"
+      "deployApplicationId": "396337663004643328",
+      "deployApplicationUuid": "fd5c49f7-6b3e-4f48-acfe-bb4270a05781"
     }
   },
   "tokens": {
@@ -86,7 +86,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390908459559686144",
-    "deployApplicationUuid": "662b377f-da83-43a1-bce1-b9e227ba5df7"
+    "deployApplicationId": "396337669472260096",
+    "deployApplicationUuid": "b8491699-e10f-483c-9732-cb58c527a58c"
   }
 }
