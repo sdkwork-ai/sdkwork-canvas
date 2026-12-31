@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:fac11126430616ec6f0c3944d334ea9bc36d09759037b9b8e6288d810c10b669",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-canvas-backend-sdk",
+  "sdkName": "sdkwork-canvas-backend-sdk",
+  "title": "SDKWork Canvas Backend API SDK",
+  "sdkOwner": "sdkwork-canvas",
+  "apiAuthority": "sdkwork-canvas-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkNotesBackendClient",
+  "packageName": "@sdkwork/canvas-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/canvas-backend-sdk",
+      "transportPackageName": "sdkwork-canvas-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-canvas-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "npm install @sdkwork/canvas-backend-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-canvas-backend-sdk",
+      "transportPackageName": "sdkwork-canvas-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-backend-sdk-python",
+      "generatedOutput": "sdkwork-canvas-backend-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-canvas-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-canvas-backend-sdk",
+      "transportPackageName": "sdkwork-canvas-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-backend-sdk-go",
+      "generatedOutput": "sdkwork-canvas-backend-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-canvas-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-canvas-backend-sdk",
+      "transportPackageName": "sdkwork-canvas-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-backend-sdk-java",
+      "generatedOutput": "sdkwork-canvas-backend-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-canvas-backend-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-canvas-backend-sdk",
+      "transportPackageName": "sdkwork-canvas-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-backend-sdk-rust",
+      "generatedOutput": "sdkwork-canvas-backend-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-canvas-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "canvas.aiJobs",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "aiJobs.cancel",
+          "callPath": "canvas.aiJobs.cancel",
+          "action": "cancel",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/canvas/ai_jobs/{aiJobId}/cancel",
+          "auth": "dual-token",
+          "summary": "Cancel a running AI job through backend-admin controls."
+        },
+        {
+          "operationId": "aiJobs.claim",
+          "callPath": "canvas.aiJobs.claim",
+          "action": "claim",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/canvas/ai_jobs/{aiJobId}/claim",
+          "auth": "dual-token",
+          "summary": "Claim a queued AI job for backend worker execution."
+        },
+        {
+          "operationId": "aiJobs.complete",
+          "callPath": "canvas.aiJobs.complete",
+          "action": "complete",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/canvas/ai_jobs/{aiJobId}/complete",
+          "auth": "dual-token",
+          "summary": "Complete a running AI job and persist reviewable suggestions."
+        }
+      ]
+    },
+    {
+      "name": "canvas.aiJobs.admin",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "aiJobs.admin.list",
+          "callPath": "canvas.aiJobs.admin.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/canvas/ai_jobs",
+          "auth": "dual-token",
+          "summary": "List AI jobs for backend-admin review."
+        },
+        {
+          "operationId": "aiJobs.admin.retrieve",
+          "callPath": "canvas.aiJobs.admin.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/canvas/ai_jobs/{aiJobId}",
+          "auth": "dual-token",
+          "summary": "Retrieve backend-admin AI job details."
+        }
+      ]
+    },
+    {
+      "name": "canvas.aiSuggestions",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "aiSuggestions.accept",
+          "callPath": "canvas.aiSuggestions.accept",
+          "action": "accept",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/canvas/ai_suggestions/{aiSuggestionId}/accept",
+          "auth": "dual-token",
+          "summary": "Accept an AI suggestion through backend-admin controls."
+        },
+        {
+          "operationId": "aiSuggestions.reject",
+          "callPath": "canvas.aiSuggestions.reject",
+          "action": "reject",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/canvas/ai_suggestions/{aiSuggestionId}/reject",
+          "auth": "dual-token",
+          "summary": "Reject an AI suggestion through backend-admin controls."
+        },
+        {
+          "operationId": "aiSuggestions.apply",
+          "callPath": "canvas.aiSuggestions.apply",
+          "action": "apply",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/canvas/ai_suggestions/{aiSuggestionId}/apply",
+          "auth": "dual-token",
+          "summary": "Apply an accepted AI suggestion through backend-admin controls."
+        }
+      ]
+    },
+    {
+      "name": "canvas.aiSuggestions.feedback",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "aiSuggestions.feedback.list",
+          "callPath": "canvas.aiSuggestions.feedback.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/canvas/ai_suggestions/{aiSuggestionId}/feedback",
+          "auth": "dual-token",
+          "summary": "List AI suggestion feedback for backend-admin quality review."
+        }
+      ]
+    },
+    {
+      "name": "canvas.diagnostics.driveOrphans",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "diagnostics.driveOrphans.list",
+          "callPath": "canvas.diagnostics.driveOrphans.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/canvas/diagnostics/drive_orphans",
+          "auth": "dual-token",
+          "summary": "List Notes metadata records with missing or inconsistent Drive bindings."
+        },
+        {
+          "operationId": "diagnostics.driveOrphans.create",
+          "callPath": "canvas.diagnostics.driveOrphans.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/canvas/diagnostics/drive_orphans",
+          "auth": "dual-token",
+          "summary": "Queue repair for Notes metadata records with inconsistent Drive bindings."
+        }
+      ]
+    },
+    {
+      "name": "canvas.indexJobs",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "indexJobs.list",
+          "callPath": "canvas.indexJobs.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/canvas/index_jobs",
+          "auth": "dual-token",
+          "summary": "List Notes index and projection jobs."
+        },
+        {
+          "operationId": "indexJobs.create",
+          "callPath": "canvas.indexJobs.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/canvas/index_jobs",
+          "auth": "dual-token",
+          "summary": "Create an index or projection job."
+        },
+        {
+          "operationId": "indexJobs.retrieve",
+          "callPath": "canvas.indexJobs.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/canvas/index_jobs/{indexJobId}",
+          "auth": "dual-token",
+          "summary": "Retrieve an index or projection job."
+        }
+      ]
+    },
+    {
+      "name": "canvas.workspaces.admin",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "workspaces.admin.list",
+          "callPath": "canvas.workspaces.admin.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/canvas/workspaces",
+          "auth": "dual-token",
+          "summary": "List Notes workspaces for backend-admin governance."
+        },
+        {
+          "operationId": "workspaces.admin.retrieve",
+          "callPath": "canvas.workspaces.admin.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/canvas/workspaces/{workspaceId}",
+          "auth": "dual-token",
+          "summary": "Retrieve backend-admin workspace diagnostics."
+        },
+        {
+          "operationId": "workspaces.admin.update",
+          "callPath": "canvas.workspaces.admin.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/canvas/workspaces/{workspaceId}",
+          "auth": "dual-token",
+          "summary": "Update backend-admin workspace governance fields."
+        }
+      ]
+    },
+    {
+      "name": "canvas.workspaces.projection",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "workspaces.projection.rebuild",
+          "callPath": "canvas.workspaces.projection.rebuild",
+          "action": "rebuild",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/canvas/workspaces/{workspaceId}/projection_rebuild",
+          "auth": "dual-token",
+          "summary": "Queue a projection rebuild for a Notes workspace."
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-backend-sdk",
+      "role": "appbase-backend-management-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-iam-backend-api",
+      "apiPrefix": "/backend/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-backend-sdk",
+        "rust": "sdkwork-iam-backend-sdk",
+        "java": "com.sdkwork:sdkwork-iam-backend-sdk",
+        "python": "sdkwork-iam-backend-sdk",
+        "go": "github.com/sdkwork/sdkwork-iam-backend-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-drive-backend-sdk",
+      "role": "drive-backend-file-governance-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-drive.backend",
+      "apiPrefix": "/backend/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/drive-backend-sdk",
+        "rust": "sdkwork-drive-backend-sdk",
+        "java": "com.sdkwork:sdkwork-drive-backend-sdk",
+        "python": "sdkwork-drive-backend-sdk",
+        "go": "github.com/sdkwork/sdkwork-drive-backend-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/canvas-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": []
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node scripts/verify-canvas-contract-foundation.mjs"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

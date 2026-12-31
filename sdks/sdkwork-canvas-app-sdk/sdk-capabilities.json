@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:d1004fb9a4e68c85b105ca70790b4ee6cec9adae6efe1bc39d5741c7b9da282d",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-canvas-app-sdk",
+  "sdkName": "sdkwork-canvas-app-sdk",
+  "title": "SDKWork Canvas App API SDK",
+  "sdkOwner": "sdkwork-canvas",
+  "apiAuthority": "sdkwork-canvas-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkNotesAppClient",
+  "packageName": "@sdkwork/canvas-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/canvas-app-sdk",
+      "transportPackageName": "sdkwork-canvas-app-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-app-sdk-typescript",
+      "generatedOutput": "sdkwork-canvas-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "npm install @sdkwork/canvas-app-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-canvas-app-sdk",
+      "transportPackageName": "sdkwork-canvas-app-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-app-sdk-python",
+      "generatedOutput": "sdkwork-canvas-app-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-canvas-app-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-canvas-app-sdk",
+      "transportPackageName": "sdkwork-canvas-app-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-app-sdk-go",
+      "generatedOutput": "sdkwork-canvas-app-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-canvas-app-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-canvas-app-sdk",
+      "transportPackageName": "sdkwork-canvas-app-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-app-sdk-java",
+      "generatedOutput": "sdkwork-canvas-app-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-canvas-app-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-canvas-app-sdk",
+      "transportPackageName": "sdkwork-canvas-app-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-app-sdk-rust",
+      "generatedOutput": "sdkwork-canvas-app-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-canvas-app-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "canvas.aiJobs",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "aiJobs.create",
+          "callPath": "canvas.aiJobs.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/canvas/ai_jobs",
+          "auth": "dual-token",
+          "summary": "Create an auditable AI job for selected pages, collections, or workspace context."
+        }
+      ]
+    },
+    {
+      "name": "canvas.aiSuggestions",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "aiSuggestions.accept",
+          "callPath": "canvas.aiSuggestions.accept",
+          "action": "accept",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/canvas/ai_suggestions/{aiSuggestionId}/accept",
+          "auth": "dual-token",
+          "summary": "Accept a reviewable AI suggestion for a Notes page."
+        },
+        {
+          "operationId": "aiSuggestions.reject",
+          "callPath": "canvas.aiSuggestions.reject",
+          "action": "reject",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/canvas/ai_suggestions/{aiSuggestionId}/reject",
+          "auth": "dual-token",
+          "summary": "Reject a reviewable AI suggestion for a Notes page."
+        },
+        {
+          "operationId": "aiSuggestions.apply",
+          "callPath": "canvas.aiSuggestions.apply",
+          "action": "apply",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/canvas/ai_suggestions/{aiSuggestionId}/apply",
+          "auth": "dual-token",
+          "summary": "Apply an accepted AI suggestion to Drive-backed page content."
+        }
+      ]
+    },
+    {
+      "name": "canvas.aiSuggestions.feedback",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "aiSuggestions.feedback.create",
+          "callPath": "canvas.aiSuggestions.feedback.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/canvas/ai_suggestions/{aiSuggestionId}/feedback",
+          "auth": "dual-token",
+          "summary": "Record user feedback for an AI suggestion quality loop."
+        }
+      ]
+    },
+    {
+      "name": "canvas.pages",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "pages.list",
+          "callPath": "canvas.pages.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/canvas/workspaces/{workspaceId}/boards",
+          "auth": "dual-token",
+          "summary": "List pages in a workspace."
+        },
+        {
+          "operationId": "pages.create",
+          "callPath": "canvas.pages.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/canvas/workspaces/{workspaceId}/boards",
+          "auth": "dual-token",
+          "summary": "Create a Drive-backed Notes page."
+        },
+        {
+          "operationId": "pages.retrieve",
+          "callPath": "canvas.pages.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/canvas/boards/{pageId}",
+          "auth": "dual-token",
+          "summary": "Retrieve Notes page metadata and Drive binding references."
+        },
+        {
+          "operationId": "pages.update",
+          "callPath": "canvas.pages.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/app/v3/api/canvas/boards/{pageId}",
+          "auth": "dual-token",
+          "summary": "Update mutable Notes page metadata."
+        },
+        {
+          "operationId": "pages.remoteApply",
+          "callPath": "canvas.pages.remoteApply",
+          "action": "remoteApply",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/canvas/boards/{pageId}/remote_apply",
+          "auth": "dual-token",
+          "summary": "Apply a queued sync mutation to a Notes page."
+        }
+      ]
+    },
+    {
+      "name": "canvas.pages.aiSuggestions",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "pages.aiSuggestions.list",
+          "callPath": "canvas.pages.aiSuggestions.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/canvas/boards/{pageId}/ai_suggestions",
+          "auth": "dual-token",
+          "summary": "List reviewable AI suggestions for a Notes page."
+        }
+      ]
+    },
+    {
+      "name": "canvas.pages.content",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "pages.content.retrieve",
+          "callPath": "canvas.pages.content.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/canvas/boards/{pageId}/content",
+          "auth": "dual-token",
+          "summary": "Retrieve Drive-backed page content through the Notes facade."
+        },
+        {
+          "operationId": "pages.content.update",
+          "callPath": "canvas.pages.content.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/app/v3/api/canvas/boards/{pageId}/content",
+          "auth": "dual-token",
+          "summary": "Update Drive-backed page content and refresh Notes current version pointers."
+        }
+      ]
+    },
+    {
+      "name": "canvas.pages.versions",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "pages.versions.list",
+          "callPath": "canvas.pages.versions.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/canvas/boards/{pageId}/versions",
+          "auth": "dual-token",
+          "summary": "List Drive node versions for a Notes page through the Notes business facade."
+        },
+        {
+          "operationId": "pages.versions.restore",
+          "callPath": "canvas.pages.versions.restore",
+          "action": "restore",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/canvas/boards/{pageId}/versions/{driveVersionId}/restore",
+          "auth": "dual-token",
+          "summary": "Restore a Drive-owned page content version through the Notes business facade."
+        }
+      ]
+    },
+    {
+      "name": "canvas.search",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "search.list",
+          "callPath": "canvas.search.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/canvas/search",
+          "auth": "dual-token",
+          "summary": "Search Notes page projections while preserving Drive version provenance."
+        }
+      ]
+    },
+    {
+      "name": "canvas.workspaces",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "workspaces.list",
+          "callPath": "canvas.workspaces.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/canvas/workspaces",
+          "auth": "dual-token",
+          "summary": "List Notes workspaces visible to the current app principal."
+        },
+        {
+          "operationId": "workspaces.create",
+          "callPath": "canvas.workspaces.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/canvas/workspaces",
+          "auth": "dual-token",
+          "summary": "Create a Notes workspace and bind it to a Drive Notes space or compatible app-upload space."
+        }
+      ]
+    },
+    {
+      "name": "canvas.workspaces.bootstrap",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "workspaces.bootstrap.retrieve",
+          "callPath": "canvas.workspaces.bootstrap.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/canvas/workspaces/{workspaceId}/bootstrap",
+          "auth": "dual-token",
+          "summary": "Retrieve workspace bootstrap metadata for editor startup."
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-app-sdk",
+      "role": "appbase-identity-and-session-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-iam-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-app-sdk",
+        "rust": "sdkwork-iam-app-sdk",
+        "java": "com.sdkwork:sdkwork-iam-app-sdk",
+        "python": "sdkwork-iam-app-sdk",
+        "go": "github.com/sdkwork/sdkwork-iam-app-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-drive-app-sdk",
+      "role": "drive-app-file-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-drive.app",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/drive-app-sdk",
+        "rust": "sdkwork-drive-app-sdk",
+        "java": "com.sdkwork:sdkwork-drive-app-sdk",
+        "python": "sdkwork-drive-app-sdk",
+        "go": "github.com/sdkwork/sdkwork-drive-app-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/canvas-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": []
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node scripts/verify-canvas-contract-foundation.mjs"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

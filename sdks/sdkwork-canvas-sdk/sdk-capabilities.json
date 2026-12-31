@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:92c2c43540c35fcd4bd438df6fd0d8909bd7ba594c0813c9f5025ec804d7094c",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-canvas-sdk",
+  "sdkName": "sdkwork-canvas-sdk",
+  "title": "SDKWork Canvas Open API SDK",
+  "sdkOwner": "sdkwork-canvas",
+  "apiAuthority": "sdkwork-canvas-open-api",
+  "apiPrefix": "/canvas/v3/api",
+  "surface": "open-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "api-key"
+  ],
+  "primaryClient": "SdkworkNotesOpenClient",
+  "packageName": "@sdkwork/canvas-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/canvas-sdk",
+      "transportPackageName": "sdkwork-canvas-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-sdk-typescript",
+      "generatedOutput": "sdkwork-canvas-sdk-typescript/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "npm install @sdkwork/canvas-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-canvas-sdk",
+      "transportPackageName": "sdkwork-canvas-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-sdk-python",
+      "generatedOutput": "sdkwork-canvas-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-canvas-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-canvas-sdk",
+      "transportPackageName": "sdkwork-canvas-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-sdk-go",
+      "generatedOutput": "sdkwork-canvas-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-canvas-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-canvas-sdk",
+      "transportPackageName": "sdkwork-canvas-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-sdk-java",
+      "generatedOutput": "sdkwork-canvas-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-canvas-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-canvas-sdk",
+      "transportPackageName": "sdkwork-canvas-sdk-generated-typescript",
+      "workspace": "sdkwork-canvas-sdk-rust",
+      "generatedOutput": "sdkwork-canvas-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-canvas-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "canvas.exports",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "exports.create",
+          "callPath": "canvas.exports.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/canvas/v3/api/exports",
+          "auth": "api-key",
+          "summary": "Create an export job for pages, collections, or a workspace."
+        },
+        {
+          "operationId": "exports.retrieve",
+          "callPath": "canvas.exports.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/canvas/v3/api/exports/{exportId}",
+          "auth": "api-key",
+          "summary": "Retrieve export job status."
+        }
+      ]
+    },
+    {
+      "name": "canvas.pages",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "pages.list",
+          "callPath": "canvas.pages.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/canvas/v3/api/pages",
+          "auth": "api-key",
+          "summary": "List pages available to the API key context."
+        },
+        {
+          "operationId": "pages.create",
+          "callPath": "canvas.pages.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/canvas/v3/api/pages",
+          "auth": "api-key",
+          "summary": "Create a Drive-backed page through Open API."
+        },
+        {
+          "operationId": "pages.retrieve",
+          "callPath": "canvas.pages.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/canvas/v3/api/boards/{pageId}",
+          "auth": "api-key",
+          "summary": "Retrieve page metadata through Open API."
+        },
+        {
+          "operationId": "pages.update",
+          "callPath": "canvas.pages.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/canvas/v3/api/boards/{pageId}",
+          "auth": "api-key",
+          "summary": "Update page metadata through Open API."
+        }
+      ]
+    },
+    {
+      "name": "canvas.pages.content",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "pages.content.retrieve",
+          "callPath": "canvas.pages.content.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/canvas/v3/api/boards/{pageId}/content",
+          "auth": "api-key",
+          "summary": "Retrieve Drive-backed page content through the Notes Open API facade."
+        },
+        {
+          "operationId": "pages.content.update",
+          "callPath": "canvas.pages.content.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/canvas/v3/api/boards/{pageId}/content",
+          "auth": "api-key",
+          "summary": "Update Drive-backed page content through Open API."
+        }
+      ]
+    },
+    {
+      "name": "canvas.pages.versions",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "pages.versions.list",
+          "callPath": "canvas.pages.versions.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/canvas/v3/api/boards/{pageId}/versions",
+          "auth": "api-key",
+          "summary": "List Drive node versions for a Notes page."
+        },
+        {
+          "operationId": "pages.versions.restore",
+          "callPath": "canvas.pages.versions.restore",
+          "action": "restore",
+          "httpMethod": "POST",
+          "path": "/canvas/v3/api/boards/{pageId}/versions/{driveVersionId}/restore",
+          "auth": "api-key",
+          "summary": "Restore a Drive-owned page content version through Open API."
+        }
+      ]
+    },
+    {
+      "name": "canvas.search",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "search.list",
+          "callPath": "canvas.search.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/canvas/v3/api/search",
+          "auth": "api-key",
+          "summary": "Search page projections through Open API."
+        }
+      ]
+    },
+    {
+      "name": "canvas.workspaces",
+      "tag": "canvas",
+      "operations": [
+        {
+          "operationId": "workspaces.list",
+          "callPath": "canvas.workspaces.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/canvas/v3/api/workspaces",
+          "auth": "api-key",
+          "summary": "List workspaces available to the API key context."
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/canvas-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": []
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node scripts/verify-canvas-contract-foundation.mjs"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
