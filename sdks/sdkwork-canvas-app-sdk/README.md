@@ -24,7 +24,7 @@ Rules:
 - Frontend services should receive Notes and Drive SDK clients through injected ports rather than raw HTTP.
 
 <!-- sdkwork:sdk-docs:start -->
-<!-- sdkwork-docs:hash=d1004fb9a4e68c85b105ca70790b4ee6cec9adae6efe1bc39d5741c7b9da282d template=1 -->
+<!-- sdkwork-docs:hash=9c94d9c8ceff5a81334f0beaa1f72ae197b128d1e21607b711e5f3770f7a890b template=1 -->
 ## SDK Capability Reference (Generated)
 
 > Generated from `sdk-manifest.json`, `specs/component.spec.json`, and the family OpenAPI contract by `sdkwork-specs/tools/sync-sdk-docs.mjs`. Do not edit this block by hand; run the sync command after regenerating the SDK.
@@ -90,6 +90,7 @@ Rules:
 - [AGENTS.md](AGENTS.md) — agent integration guide
 - [sdk-capabilities.json](sdk-capabilities.json) — machine-readable capability index
 - [canvas-app-sdk-integration/SKILL.md](skills/canvas-app-sdk-integration/SKILL.md) — integration skill (declared in [skills/README.md](skills/README.md))
+- Generated language READMEs: `sdkwork-canvas-app-sdk-typescript/generated/server-openapi/README.md`
 
 ### Regenerate And Verify
 

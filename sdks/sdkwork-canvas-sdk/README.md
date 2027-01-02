@@ -19,7 +19,7 @@ Dependency boundary:
 - It does not copy Drive API operations or expose Drive storage/provider internals.
 
 <!-- sdkwork:sdk-docs:start -->
-<!-- sdkwork-docs:hash=92c2c43540c35fcd4bd438df6fd0d8909bd7ba594c0813c9f5025ec804d7094c template=1 -->
+<!-- sdkwork-docs:hash=a3630beb8c679c7eae4e23a1287e124ecc1825b038d53880da42fbd38cfd450f template=1 -->
 ## SDK Capability Reference (Generated)
 
 > Generated from `sdk-manifest.json`, `specs/component.spec.json`, and the family OpenAPI contract by `sdkwork-specs/tools/sync-sdk-docs.mjs`. Do not edit this block by hand; run the sync command after regenerating the SDK.
@@ -75,6 +75,7 @@ No dependency SDKs declared (`sdkDependencies: []`).
 - [AGENTS.md](AGENTS.md) — agent integration guide
 - [sdk-capabilities.json](sdk-capabilities.json) — machine-readable capability index
 - [canvas-sdk-integration/SKILL.md](skills/canvas-sdk-integration/SKILL.md) — integration skill (declared in [skills/README.md](skills/README.md))
+- Generated language READMEs: `sdkwork-canvas-sdk-typescript/generated/server-openapi/README.md`
 
 ### Regenerate And Verify
 

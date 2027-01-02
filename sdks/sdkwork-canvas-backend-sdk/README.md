@@ -23,7 +23,7 @@ Rules:
 - Notes backend SDK generation must not copy Drive backend operations into Notes generated transports.
 
 <!-- sdkwork:sdk-docs:start -->
-<!-- sdkwork-docs:hash=fac11126430616ec6f0c3944d334ea9bc36d09759037b9b8e6288d810c10b669 template=1 -->
+<!-- sdkwork-docs:hash=3e3f1d2eccc4ff4a71570faa6423124543ba26b0d7b2852f717fc273ac5e99a2 template=1 -->
 ## SDK Capability Reference (Generated)
 
 > Generated from `sdk-manifest.json`, `specs/component.spec.json`, and the family OpenAPI contract by `sdkwork-specs/tools/sync-sdk-docs.mjs`. Do not edit this block by hand; run the sync command after regenerating the SDK.
@@ -88,6 +88,7 @@ Rules:
 - [AGENTS.md](AGENTS.md) — agent integration guide
 - [sdk-capabilities.json](sdk-capabilities.json) — machine-readable capability index
 - [canvas-backend-sdk-integration/SKILL.md](skills/canvas-backend-sdk-integration/SKILL.md) — integration skill (declared in [skills/README.md](skills/README.md))
+- Generated language READMEs: `sdkwork-canvas-backend-sdk-typescript/generated/server-openapi/README.md`
 
 ### Regenerate And Verify
 

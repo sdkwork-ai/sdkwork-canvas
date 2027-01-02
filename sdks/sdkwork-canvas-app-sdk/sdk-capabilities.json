@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "kind": "sdkwork.sdk.capabilities",
   "templateVersion": "1",
-  "sourceFingerprint": "sha256:d1004fb9a4e68c85b105ca70790b4ee6cec9adae6efe1bc39d5741c7b9da282d",
+  "sourceFingerprint": "sha256:9c94d9c8ceff5a81334f0beaa1f72ae197b128d1e21607b711e5f3770f7a890b",
   "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
   "sdkFamily": "sdkwork-canvas-app-sdk",
   "sdkName": "sdkwork-canvas-app-sdk",
@@ -24,7 +24,7 @@
       "transportPackageName": "sdkwork-canvas-app-sdk-generated-typescript",
       "workspace": "sdkwork-canvas-app-sdk-typescript",
       "generatedOutput": "sdkwork-canvas-app-sdk-typescript/generated/server-openapi",
-      "generatedReadme": null,
+      "generatedReadme": "sdkwork-canvas-app-sdk-typescript/generated/server-openapi/README.md",
       "install": "npm install @sdkwork/canvas-app-sdk",
       "status": "materialized",
       "version": "0.1.0"
@@ -343,7 +343,9 @@
     "capabilities": "sdk-capabilities.json",
     "skill": "skills/canvas-app-sdk-integration/SKILL.md",
     "repoIndex": "sdks/README.md",
-    "generatedReadmes": []
+    "generatedReadmes": [
+      "sdkwork-canvas-app-sdk-typescript/generated/server-openapi/README.md"
+    ]
   },
   "regenerate": {
     "generate": null,
